@@ -24,4 +24,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/JayaSurya404/leetcode/tree/master/2011-final-value-of-variable-after-performing-operations) |
+## Math
+|  |
+| ------- |
+| [2235-add-two-integers](https://github.com/JayaSurya404/leetcode/tree/master/2235-add-two-integers) |
 <!---LeetCode Topics End-->
